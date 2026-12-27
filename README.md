@@ -5,11 +5,11 @@ Planilha desenvolvida no Microsoft Excel com interface estilo aplicativo (dashbo
 
 ## Principais Funcionalidades
 
-- `Navegação Estilo App: Menu lateral interativo e botões de ação (<- ANTERIOR e PRÓXIMO ->) que guiam o preenchimento passo a passo.
-- `Validação de Dados Integrada: Listas suspensas pré-configuradas com códigos oficiais de instituições financeiras (Febraban/Bacen) e respostas padronizadas (SIM/NÃO), reduzindo erros de digitação.
-- `Cálculo Automático de Saldos: Soma instantânea do patrimônio/rendimentos declarados em diferentes bancos.
-- `Controle de Comprovantes: Campo dedicado para vincular os nomes ou caminhos dos arquivos PDF anexos (cef.pdf, itaú.pdf, btg.pdf, etc.).
-- `Registro Cronológico de Entradas: Tabela estruturada para lançamento mês a mês de holerites e notas bancárias.
+  - Navegação Estilo App: Menu lateral interativo e botões de ação (<- ANTERIOR e PRÓXIMO ->) que guiam o preenchimento passo a passo.
+  - Validação de Dados Integrada: Listas suspensas pré-configuradas com códigos oficiais de instituições financeiras (Febraban/Bacen) e respostas padronizadas (SIM/NÃO), reduzindo erros de digitação.
+  - Cálculo Automático de Saldos: Soma instantânea do patrimônio/rendimentos declarados em diferentes bancos.
+  - Controle de Comprovantes: Campo dedicado para vincular os nomes ou caminhos dos arquivos PDF anexos (cef.pdf, itaú.pdf, btg.pdf, etc.).
+  - Registro Cronológico de Entradas: Tabela estruturada para lançamento mês a mês de holerites e notas bancárias.
 
 ## Visão Geral e Telas do Sistema
 
@@ -17,20 +17,20 @@ Planilha desenvolvida no Microsoft Excel com interface estilo aplicativo (dashbo
 
 Tela inicial dedicada ao cadastro completo das informações pessoais e de endereço do contribuinte, incluindo campos específicos para cônjuge, dependência, residência no exterior e histórico de alterações em relação à entrega anterior.
 
-(![Texto](caminho)) 
+(![Texto](images/)) 
 
 ### 2. Informe de Rendimentos Bancários (INFORMES)
 
 Seção voltada para o consolidado financeiro por instituição bancária. Conta com seleção automática de bancos via lista suspensa (com dicas de preenchimento), cálculo automático do valor total acumulado e espaço para referência dos comprovantes em PDF.
 
-(![Texto](caminho)) 
+(![Texto](images/)) 
 
 
 ### 3. Notas Bancárias ou Extrato de Holerites (NOTAS)
 
 Tabela organizada com filtros para o lançamento detalhado de todas as receitas e entradas mensais, categorizadas por Data, Categoria (ex.: Holerite) e Valor.
 
-(![Texto](caminho)) 
+(![Texto](images/)) 
 
 
 ## Estrutura das Abas
