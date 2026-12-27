@@ -13,31 +13,30 @@ Planilha desenvolvida no Microsoft Excel com interface estilo aplicativo (dashbo
 
 ## Visão Geral e Telas do Sistema
 
-
-# 1. Dados do Titular (TÍTULAR)
+### 1. Dados do Titular (TÍTULAR)
 
 Tela inicial dedicada ao cadastro completo das informações pessoais e de endereço do contribuinte, incluindo campos específicos para cônjuge, dependência, residência no exterior e histórico de alterações em relação à entrega anterior.
 
-# 2. Informe de Rendimentos Bancários (INFORMES)
+### 2. Informe de Rendimentos Bancários (INFORMES)
 
 Seção voltada para o consolidado financeiro por instituição bancária. Conta com seleção automática de bancos via lista suspensa (com dicas de preenchimento), cálculo automático do valor total acumulado e espaço para referência dos comprovantes em PDF.
 
-# 3. Notas Bancárias ou Extrato de Holerites (NOTAS)
+### 3. Notas Bancárias ou Extrato de Holerites (NOTAS)
 
 Tabela organizada com filtros para o lançamento detalhado de todas as receitas e entradas mensais, categorizadas por Data, Categoria (ex.: Holerite) e Valor.
 
 ## Estrutura das Abas
 
-
-# Aba		Descrição
-TÍTULAR		Formulário com dados cadastrais da pessoa física.
-INFORMES	Consolidação de saldos e informes por instituição financeira.
-NOTAS		Registro tabular das entradas mensais (holerites e extratos).
-TABELAS		Base auxiliar contendo a lista de códigos e nomes dos bancos para validação de dados.
+| Aba |		| Descrição | 
+|---|---|
+|TÍTULAR|		|Formulário com dados cadastrais da pessoa física.|
+|INFORMES|	|Consolidação de saldos e informes por instituição financeira.|
+|NOTAS|		|Registro tabular das entradas mensais (holerites e extratos).|
+|TABELAS|		|Base auxiliar contendo a lista de códigos e nomes dos bancos para validação de dados.|
 
 ## Estrutura das AbasExportar para as Planilhas
 
-# Como Utilizar
+### Como Utilizar
 
 1. Faça o download do arquivo .xlsx neste repositório (ou clone o projeto).
 2. Abra a planilha no Microsoft Excel (recomendado habilitar macros/conteúdo, caso utilize navegação via VBA).
@@ -45,6 +44,6 @@ TABELAS		Base auxiliar contendo a lista de códigos e nomes dos bancos para vali
 4. Utilize o botão PRÓXIMO -> ou o menu lateral esquerdo para avançar entre INFORMES e NOTAS.
 5. Ao finalizar, utilize os dados consolidados para agilizar o preenchimento no Programa Gerador da Declaração (PGD) da Receita Federal.
 
-⚠️ Aviso Legal
+### Aviso Legal
 
 Os dados exibidos nas capturas de tela são meramente ilustrativos/fictícios. Esta planilha possui caráter estritamente organizacional e não substitui o programa oficial da Receita Federal nem a assessoria de um contador.
