@@ -17,20 +17,20 @@ Planilha desenvolvida no Microsoft Excel com interface estilo aplicativo (dashbo
 
 Tela inicial dedicada ao cadastro completo das informações pessoais e de endereço do contribuinte, incluindo campos específicos para cônjuge, dependência, residência no exterior e histórico de alterações em relação à entrega anterior.
 
-(![Texto](images/)) 
+(![Texto](imagens/01-dados-titular.png)) 
 
 ### 2. Informe de Rendimentos Bancários (INFORMES)
 
 Seção voltada para o consolidado financeiro por instituição bancária. Conta com seleção automática de bancos via lista suspensa (com dicas de preenchimento), cálculo automático do valor total acumulado e espaço para referência dos comprovantes em PDF.
 
-(![Texto](images/)) 
+(![Texto](imagens/02-informe-bancario.png)) 
 
 
 ### 3. Notas Bancárias ou Extrato de Holerites (NOTAS)
 
 Tabela organizada com filtros para o lançamento detalhado de todas as receitas e entradas mensais, categorizadas por Data, Categoria (ex.: Holerite) e Valor.
 
-(![Texto](images/)) 
+(![Texto](imagens/03-notas-holerites.png)) 
 
 
 ## Estrutura das Abas
