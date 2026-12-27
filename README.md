@@ -29,10 +29,10 @@ Tabela organizada com filtros para o lançamento detalhado de todas as receitas 
 
 | Aba | Descrição | 
 |---|---|
-| TÍTULAR |		| Formulário com dados cadastrais da pessoa física. |
-| INFORMES |	| Consolidação de saldos e informes por instituição financeira. |
-| NOTAS |		| Registro tabular das entradas mensais (holerites e extratos). |
-| TABELAS |		| Base auxiliar contendo a lista de códigos e nomes dos bancos para validação de dados. |
+| TÍTULAR |	Formulário com dados cadastrais da pessoa física. |
+| INFORMES | Consolidação de saldos e informes por instituição financeira. |
+| NOTAS |	Registro tabular das entradas mensais (holerites e extratos). |
+| TABELAS | Base auxiliar contendo a lista de códigos e nomes dos bancos para validação de dados. |
 
 ## Estrutura das AbasExportar para as Planilhas
 
