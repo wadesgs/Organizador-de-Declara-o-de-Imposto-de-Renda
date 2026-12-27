@@ -1,9 +1,9 @@
-📊 # Organizador de Declaração de Imposto de Renda (Master App)
+# Organizador de Declaração de Imposto de Renda (Master App)
 
 Planilha desenvolvida no Microsoft Excel com interface estilo aplicativo (dashboard com menu lateral e navegação guiada entre abas) para centralizar, validar e organizar os dados exigidos na declaração anual do Imposto de Renda Pessoa Física (IRPF).
 - [Organizador de Declaração de Imposto de Renda.xlsx](./Organizador%20de%20Declara%C3%A7%C3%A3o%20de%20Imposto%20de%20Renda.xlsx)
 
-✨ ## Principais Funcionalidades
+## Principais Funcionalidades
 
 • Navegação Estilo App: Menu lateral interativo e botões de ação (<- ANTERIOR e PRÓXIMO ->) que guiam o preenchimento passo a passo.
 • Validação de Dados Integrada: Listas suspensas pré-configuradas com códigos oficiais de instituições financeiras (Febraban/Bacen) e respostas padronizadas (SIM/NÃO), reduzindo erros de digitação.
@@ -11,37 +11,33 @@ Planilha desenvolvida no Microsoft Excel com interface estilo aplicativo (dashbo
 • Controle de Comprovantes: Campo dedicado para vincular os nomes ou caminhos dos arquivos PDF anexos (cef.pdf, itaú.pdf, btg.pdf, etc.).
 • Registro Cronológico de Entradas: Tabela estruturada para lançamento mês a mês de holerites e notas bancárias.
 
-🖥️ Visão Geral e Telas do Sistema
+## Visão Geral e Telas do Sistema
 
 
-1. Dados do Titular (TÍTULAR)
+# 1. Dados do Titular (TÍTULAR)
 
 Tela inicial dedicada ao cadastro completo das informações pessoais e de endereço do contribuinte, incluindo campos específicos para cônjuge, dependência, residência no exterior e histórico de alterações em relação à entrega anterior.
 
-2. Informe de Rendimentos Bancários (INFORMES)
+# 2. Informe de Rendimentos Bancários (INFORMES)
 
 Seção voltada para o consolidado financeiro por instituição bancária. Conta com seleção automática de bancos via lista suspensa (com dicas de preenchimento), cálculo automático do valor total acumulado e espaço para referência dos comprovantes em PDF.
 
-3. Notas Bancárias ou Extrato de Holerites (NOTAS)
+# 3. Notas Bancárias ou Extrato de Holerites (NOTAS)
 
 Tabela organizada com filtros para o lançamento detalhado de todas as receitas e entradas mensais, categorizadas por Data, Categoria (ex.: Holerite) e Valor.
 
-🗂️ Estrutura das Abas
+## Estrutura das Abas
 
 
-Aba	Descrição
-TÍTULAR
-	Formulário com dados cadastrais da pessoa física.
-INFORMES
-	Consolidação de saldos e informes por instituição financeira.
-NOTAS
-	Registro tabular das entradas mensais (holerites e extratos).
-TABELAS
-	Base auxiliar contendo a lista de códigos e nomes dos bancos para validação de dados.
+# Aba		Descrição
+TÍTULAR		Formulário com dados cadastrais da pessoa física.
+INFORMES	Consolidação de saldos e informes por instituição financeira.
+NOTAS		Registro tabular das entradas mensais (holerites e extratos).
+TABELAS		Base auxiliar contendo a lista de códigos e nomes dos bancos para validação de dados.
 
-🗂️ Estrutura das AbasExportar para as Planilhas
+## Estrutura das AbasExportar para as Planilhas
 
-🚀 Como Utilizar
+# Como Utilizar
 
 1. Faça o download do arquivo .xlsx neste repositório (ou clone o projeto).
 2. Abra a planilha no Microsoft Excel (recomendado habilitar macros/conteúdo, caso utilize navegação via VBA).
