@@ -1,9 +1,9 @@
-📊 #Organizador de Declaração de Imposto de Renda (Master App)
+📊 # Organizador de Declaração de Imposto de Renda (Master App)
 
 Planilha desenvolvida no Microsoft Excel com interface estilo aplicativo (dashboard com menu lateral e navegação guiada entre abas) para centralizar, validar e organizar os dados exigidos na declaração anual do Imposto de Renda Pessoa Física (IRPF).
-- [Organizador de Declaração de Imposto de Renda.xlsx] (./Organizador%20de%20Declara%C3%A7%C3%A3o%20de%20Imposto%20de%20Renda.xlsx)
+- [Organizador de Declaração de Imposto de Renda.xlsx](./Organizador%20de%20Declara%C3%A7%C3%A3o%20de%20Imposto%20de%20Renda.xlsx)
 
-✨ ##Principais Funcionalidades
+✨ ## Principais Funcionalidades
 
 • Navegação Estilo App: Menu lateral interativo e botões de ação (<- ANTERIOR e PRÓXIMO ->) que guiam o preenchimento passo a passo.
 • Validação de Dados Integrada: Listas suspensas pré-configuradas com códigos oficiais de instituições financeiras (Febraban/Bacen) e respostas padronizadas (SIM/NÃO), reduzindo erros de digitação.
